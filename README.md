@@ -6,7 +6,7 @@ A compact, self-contained MP3 player built around an **ESP32-C6** and Adafruit_P
 
 | Component | Notes |
 |-----------|-------|
-| ESP32-C6-DEV-KIT-NX | Main computer |
+| Raspberry Pi Pico 2w | Main computer |
 | Adafruit MicroSD SPI or SDIO Card Breakout Board | SD-card module for file storage. Supports up to 32 GB. |
 | 0.96" OLED Display | 128 × 64 px, I²C interface, white-on-black. |
 | Adafruit PCM5122 I2S DAC with Line Level Output - HW, I2C or SPI | Digital to audio conversion and output. |
@@ -24,15 +24,15 @@ A compact, self-contained MP3 player built around an **ESP32-C6** and Adafruit_P
 
 | Function | GPIO |
 |----------|------|
-| I²C SDA (OLED) | 06 |
-| I²C SCL (OLED) | 07 |
-| CLK (MicroSD Breakout Board) | 00 |
-| SO (MicroSD Breakout Board) | 01 |
-| SI (MicroSD Breakout Board) | 10 |
-| CS (MicroSD Breakout Board) | 11 |
-| WSEL (PCM5122 I2S DAC) | 23 |
-| DIN (PCM5122 I2S DAC) | 22 |
-| BCK (PCM5122 I2S DAC) | 21 |
+| I²C SDA (OLED) | 00 |
+| I²C SCL (OLED) | 01 |
+| CLK (MicroSD Breakout Board) | 02 |
+| SO (MicroSD Breakout Board) | 03 |
+| SI (MicroSD Breakout Board) | 04 |
+| CS (MicroSD Breakout Board) | 05 |
+| DIN (PCM5122 I2S DAC) | 06 |
+| BCK (PCM5122 I2S DAC) | 07 |
+| WSEL (PCM5122 I2S DAC) | 08 |
 
 The DAC can also be pinned to the I²C SDA and SCL pins for filtering, de-emphasis, mute, as well as gain changes. To put into use, include the Adafruit_BusIO and Adafruit_PCM51xx libraries. See documentation [here](https://learn.adafruit.com/adafruit-pcm5122-i2s-dac/overview).
 
